@@ -2287,7 +2287,7 @@ Blockly.Arduino['amb82_mini_telegram'] = function(block) {
 	'    client.println();\n'+
 	'    client.print(head);\n'+
 	'    for (size_t n=0;n<fbLen;n=n+1024) {\n'+
-	'      if (n+1024<fbLen) {\n'+
+	'      if (n+1024<=fbLen) {\n'+
 	'        client.write(fbBuf, 1024);\n'+
 	'        fbBuf += 1024;\n'+
 	'      } else if (fbLen%1024>0) {\n'+
@@ -2359,7 +2359,7 @@ Blockly.Arduino['amb82_mini_telegram_custom'] = function(block) {
 	'    client.println();\n'+
 	'    client.print(head);\n'+
 	'    for (size_t n=0;n<fbLen;n=n+1024) {\n'+
-	'      if (n+1024<fbLen) {\n'+
+	'      if (n+1024<=fbLen) {\n'+
 	'        client.write(fbBuf, 1024);\n'+
 	'        fbBuf += 1024;\n'+
 	'      } else if (fbLen%1024>0) {\n'+
@@ -5273,7 +5273,7 @@ Blockly.Arduino['amb82_mini_video_tcp'] = function(block) {
 			'   	        	size_t fbLen = img_len;\n'+ 
 			'   	        	client81.print(head);\n'+ 
 			'   	        	for (size_t n=0;n<fbLen;n=n+1024) {\n'+ 
-			'   	        	  	if (n+1024<fbLen) {\n'+ 
+			'   	        	  	if (n+1024<=fbLen) {\n'+ 
 			'   	        	   		client81.write(fbBuf, 1024);\n'+ 
 			'   	        	   		fbBuf += 1024;\n'+ 
 			'   	        		}\n'+ 
@@ -5839,7 +5839,7 @@ Blockly.Arduino['amb82_mini_linenotify'] = function(block) {
 			'    client.print(head);\n'+
 			'    \n'+
 			'    for (size_t n=0;n<fbLen;n=n+1024) {\n'+
-			'      if (n+1024<fbLen) {\n'+
+			'      if (n+1024<=fbLen) {\n'+
 			'        client.write(fbBuf, 1024);\n'+
 			'        fbBuf += 1024;\n'+
 			'      }\n'+
@@ -6493,7 +6493,7 @@ Blockly.Arduino['amb82_mini_myfirmata'] = function(block) {
 			'   	        	size_t fbLen = img_len;\n'+ 
 			'   	        	client81.print(head);\n'+ 
 			'   	        	for (size_t n=0;n<fbLen;n=n+1024) {\n'+ 
-			'   	        	  	if (n+1024<fbLen) {\n'+ 
+			'   	        	  	if (n+1024<=fbLen) {\n'+ 
 			'   	        	   		client81.write(fbBuf, 1024);\n'+ 
 			'   	        	   		fbBuf += 1024;\n'+ 
 			'   	        		}\n'+ 
@@ -6550,7 +6550,7 @@ Blockly.Arduino['amb82_mini_myfirmata'] = function(block) {
 			'   	        	size_t fbLen = img_len;\n'+ 
 			'   	        	client82.print(head);\n'+ 
 			'   	        	for (size_t n=0;n<fbLen;n=n+1024) {\n'+ 
-			'   	        	  	if (n+1024<fbLen) {\n'+ 
+			'   	        	  	if (n+1024<=fbLen) {\n'+ 
 			'   	        	   		client82.write(fbBuf, 1024);\n'+ 
 			'   	        	   		fbBuf += 1024;\n'+ 
 			'   	        		}\n'+ 
@@ -7334,7 +7334,7 @@ Blockly.Arduino['amb82_mini_chat_myfirmata'] = function(block) {
 			'   	        	size_t fbLen = img_len;\n'+ 
 			'   	        	client81.print(head);\n'+ 
 			'   	        	for (size_t n=0;n<fbLen;n=n+1024) {\n'+ 
-			'   	        	  	if (n+1024<fbLen) {\n'+ 
+			'   	        	  	if (n+1024<=fbLen) {\n'+ 
 			'   	        	   		client81.write(fbBuf, 1024);\n'+ 
 			'   	        	   		fbBuf += 1024;\n'+ 
 			'   	        		}\n'+ 
@@ -7391,7 +7391,7 @@ Blockly.Arduino['amb82_mini_chat_myfirmata'] = function(block) {
 			'   	        	size_t fbLen = img_len;\n'+ 
 			'   	        	client82.print(head);\n'+ 
 			'   	        	for (size_t n=0;n<fbLen;n=n+1024) {\n'+ 
-			'   	        	  	if (n+1024<fbLen) {\n'+ 
+			'   	        	  	if (n+1024<=fbLen) {\n'+ 
 			'   	        	   		client82.write(fbBuf, 1024);\n'+ 
 			'   	        	   		fbBuf += 1024;\n'+ 
 			'   	        		}\n'+ 
@@ -7542,7 +7542,7 @@ Blockly.Arduino['amb82_mini_stream'] = function(block) {
 			'   	        	size_t fbLen = img_len;\n'+ 
 			'   	        	client.print(head);\n'+ 
 			'   	        	for (size_t n=0;n<fbLen;n=n+1024) {\n'+ 
-			'   	        	  	if (n+1024<fbLen) {\n'+ 
+			'   	        	  	if (n+1024<=fbLen) {\n'+ 
 			'   	        	   		client.write(fbBuf, 1024);\n'+ 
 			'   	        	   		fbBuf += 1024;\n'+ 
 			'   	        		}\n'+ 
@@ -14157,7 +14157,7 @@ Blockly.Arduino['esp32_pixelbit_myfirmata'] = function(block) {
 			'   	            uint8_t *fbBuf = fb->buf;\n'+
 			'   	            size_t fbLen = fb->len;\n'+
 			'   	            for (size_t n=0;n<fbLen;n=n+1024) {\n'+
-			'   	                if (n+1024<fbLen) {\n'+
+			'   	                if (n+1024<=fbLen) {\n'+
 			'   	                client.write(fbBuf, 1024);\n'+
 			'   	                fbBuf += 1024;\n'+
 			'   	            }\n'+
@@ -14238,7 +14238,7 @@ Blockly.Arduino['esp32_pixelbit_myfirmata'] = function(block) {
 			'		              uint8_t *fbBuf = fb->buf;\n'+
 			'		              size_t fbLen = fb->len;\n'+
 			'		              for (size_t n=0;n<fbLen;n=n+1024) {\n'+
-			'		                if (n+1024<fbLen) {\n'+
+			'		                if (n+1024<=fbLen) {\n'+
 			'		                  client.write(fbBuf, 1024);\n'+
 			'		                  fbBuf += 1024;\n'+
 			'		                }\n'+
@@ -26599,7 +26599,7 @@ Blockly.Arduino['esp32_cam_myfirmata'] = function(block) {
 			'   	            uint8_t *fbBuf = fb->buf;\n'+
 			'   	            size_t fbLen = fb->len;\n'+
 			'   	            for (size_t n=0;n<fbLen;n=n+1024) {\n'+
-			'   	                if (n+1024<fbLen) {\n'+
+			'   	                if (n+1024<=fbLen) {\n'+
 			'   	                client.write(fbBuf, 1024);\n'+
 			'   	                fbBuf += 1024;\n'+
 			'   	            }\n'+
@@ -26686,7 +26686,7 @@ Blockly.Arduino['esp32_cam_myfirmata'] = function(block) {
 			'		              uint8_t *fbBuf = fb->buf;\n'+
 			'		              size_t fbLen = fb->len;\n'+
 			'		              for (size_t n=0;n<fbLen;n=n+1024) {\n'+
-			'		                if (n+1024<fbLen) {\n'+
+			'		                if (n+1024<=fbLen) {\n'+
 			'		                  client.write(fbBuf, 1024);\n'+
 			'		                  fbBuf += 1024;\n'+
 			'		                }\n'+
@@ -26945,7 +26945,7 @@ Blockly.Arduino['esp32_cam_stream_only_myfirmata'] = function(block) {
 			'		              uint8_t *fbBuf = fb->buf;\n'+
 			'		              size_t fbLen = fb->len;\n'+
 			'		              for (size_t n=0;n<fbLen;n=n+1024) {\n'+
-			'		                if (n+1024<fbLen) {\n'+
+			'		                if (n+1024<=fbLen) {\n'+
 			'		                  client.write(fbBuf, 1024);\n'+
 			'		                  fbBuf += 1024;\n'+
 			'		                }\n'+
@@ -28668,7 +28668,7 @@ Blockly.Arduino['esp32_cam_linenotify'] = function(block) {
 			'    uint8_t *fbBuf = fb->buf;\n'+
 			'    size_t fbLen = fb->len;\n'+
 			'    for (size_t n=0;n<fbLen;n=n+1024) {\n'+
-			'      if (n+1024<fbLen) {\n'+
+			'      if (n+1024<=fbLen) {\n'+
 			'        client.write(fbBuf, 1024);\n'+
 			'        fbBuf += 1024;\n'+
 			'      }\n'+
@@ -28749,7 +28749,7 @@ Blockly.Arduino['esp32_cam_telegrambot'] = function(block) {
 	'    uint8_t *fbBuf = fb->buf;\n'+
 	'    size_t fbLen = fb->len;\n'+
 	'    for (size_t n=0;n<fbLen;n=n+1024) {\n'+
-	'      if (n+1024<fbLen) {\n'+
+	'      if (n+1024<=fbLen) {\n'+
 	'        client.write(fbBuf, 1024);\n'+
 	'        fbBuf += 1024;\n'+
 	'      } else if (fbLen%1024>0) {\n'+
@@ -28826,7 +28826,7 @@ Blockly.Arduino['esp32_cam_telegrambot_custom'] = function(block) {
 	'    uint8_t *fbBuf = fb->buf;\n'+
 	'    size_t fbLen = fb->len;\n'+
 	'    for (size_t n=0;n<fbLen;n=n+1024) {\n'+
-	'      if (n+1024<fbLen) {\n'+
+	'      if (n+1024<=fbLen) {\n'+
 	'        client.write(fbBuf, 1024);\n'+
 	'        fbBuf += 1024;\n'+
 	'      } else if (fbLen%1024>0) {\n'+
@@ -29107,7 +29107,7 @@ function amb82_mini_video_tcp81() {
 			'   	        	size_t fbLen = img_len;\n'+ 
 			'   	        	client81.print(head);\n'+ 
 			'   	        	for (size_t n=0;n<fbLen;n=n+1024) {\n'+ 
-			'   	        	  	if (n+1024<fbLen) {\n'+ 
+			'   	        	  	if (n+1024<=fbLen) {\n'+ 
 			'   	        	   		client81.write(fbBuf, 1024);\n'+ 
 			'   	        	   		fbBuf += 1024;\n'+ 
 			'   	        		}\n'+ 
@@ -29215,7 +29215,7 @@ function amb82_mini_video_tcp80() {
 			'   	        	size_t fbLen = img_len;\n'+ 
 			'   	        	client.print(head);\n'+ 
 			'   	        	for (size_t n=0;n<fbLen;n=n+1024) {\n'+ 
-			'   	        	  	if (n+1024<fbLen) {\n'+ 
+			'   	        	  	if (n+1024<=fbLen) {\n'+ 
 			'   	        	   		client.write(fbBuf, 1024);\n'+ 
 			'   	        	   		fbBuf += 1024;\n'+ 
 			'   	        		}\n'+ 
