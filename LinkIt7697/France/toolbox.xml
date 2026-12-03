@@ -2248,200 +2248,176 @@
 		</category>
 		<sep id="category_sep"></sep>		
 		<category name="servermodule"> 
-			  <block type="amb82_mini_myfirmata">
+		  <block type="customcode_comment">
+			<value name="text">
+			  <block type="text" id="[|=?uMGr3Iz`a2k#z@3`">
+				<field name="TEXT">首頁:80、串流:81、截圖:82</field>
+			  </block>
+			</value>
+			<next>
+			  <block type="amb82_mini_myfirmata" id="dQ=,k=qYZ%3|XOP6d/PM">
 				<field name="baudrate">115200</field>
 				<field name="framesize">VIDEO_VGA</field>
+				<field name="rotation">0</field>
 				<value name="ssid">
-				  <block type="text">
+				  <block type="text" id="*-Gemy0JSt||{ZZb(wlc">
 					<field name="TEXT">teacher</field>
 				  </block>
 				</value>
 				<value name="password">
-				  <block type="text">
+				  <block type="text" id="slVcD1c~8T[M]f{)WUg@">
 					<field name="TEXT">12345678</field>
 				  </block>
 				</value>
 				<value name="ssid_ap">
-				  <block type="text">
+				  <block type="text" id="Md+XBx78h#p)E8KnQ,0~">
 					<field name="TEXT">AmebaPro2</field>
 				  </block>
 				</value>
 				<value name="password_ap">
-				  <block type="text">
+				  <block type="text" id="DJf:wrg)U]S_gH`0hM/u">
 					<field name="TEXT">12345678</field>
 				  </block>
-				</value>				
+				</value>
 				<value name="width">
-				  <block type="math_number">
+				  <block type="math_number" id="#M_*ejvq5QHWr)B6ut^H">
 					<field name="NUM">640</field>
 				  </block>
-				</value> 
+				</value>
 				<value name="height">
-				  <block type="math_number">
+				  <block type="math_number" id="D8G/5^EZe0~zT@XC(!G3">
 					<field name="NUM">480</field>
 				  </block>
-				</value> 
+				</value>
 				<value name="mainpage">
-				  <block type="servermodule_javascript">
-					<statement name="js">
-					  <block type="image_create_stream">
-						<value name="id_">
-						  <block type="text">
-							<field name="TEXT"></field>
-						  </block>
-						</value>
-						<value name="url_">
-						  <block type="amb82_mini_stream_url">
-							<field name="type">/?still</field>
-						  </block>
-						</value>
-						<value name="left_">
-						  <block type="math_number">
-							<field name="NUM">0</field>
-						  </block>
-						</value>
-						<value name="top_">
-						  <block type="math_number">
-							<field name="NUM">0</field>
-						  </block>
-						</value>
-						<value name="zindex_">
-						  <block type="math_number">
-							<field name="NUM">999</field>
-						  </block>
-						</value>
-						<value name="display_">
-						  <block type="logic_boolean">
-							<field name="BOOL">TRUE</field>
-						  </block>
-						</value>
-						<next>
-						  <block type="image_onload_dom">
-							<value name="id_">
-							  <block type="text">
-								<field name="TEXT"></field>
-							  </block>
-							</value>
-							<statement name="do_">
-							  <block type="image_set">
-								<field name="property_">url</field>
-								<value name="id_">
-								  <block type="text">
-									<field name="TEXT"></field>
-								  </block>
-								</value>
-								<value name="value_">
-								  <block type="amb82_mini_stream_url">
-									<field name="type">/?still</field>
-								  </block>
-								</value>
-							  </block>
-							</statement>
-						  </block>
-						</next>
-					  </block>
-					</statement>
-				  </block>
+				  <block type="servermodule_javascript" id="B5iI)949#g|]Lc)x8K)I"></block>
 				</value>
 				<statement name="ExecuteCommand">
-				  <block type="customcode_comment">
+				  <block type="customcode_comment" id="=Jy2h5#WnB5Ebo/EE|{T">
 					<value name="text">
-					  <block type="text">
-						<field name="TEXT">http://192.168.xxx.xxx/?cmd=p1;p2;p3;p4;p5;p6;p7;p8;p9</field>
+					  <block type="text" id="proeZFgbEI^A:tD=4ZgO">
+						<field name="TEXT">網址參數格式 ?cmd=p1;p2;p3;p4;p5;p6;p7;p8;p9</field>
 					  </block>
 					</value>
 					<next>
-					  <block type="controls_if">
-						<mutation else="1"></mutation>
-						<value name="IF0">
-						  <block type="servermodule_cmd">
-							<value name="text">
-							  <block type="text">
-								<field name="TEXT">yourcmd</field>
-							  </block>
-							</value>
+					  <block type="fu_serial_println" id="J6Y[Npa!XpH_cn]B2@3Z">
+						<field name="serial">Serial</field>
+						<value name="data">
+						  <shadow xmlns="" type="text">
+							<field name="TEXT"></field>
+						  </shadow>
+						  <block type="servermodule_parameter_variable_urldecode" id="9vinc_|7}x~**+h/Fq=/">
+							<field name="parameter">Command</field>
+							<field name="func">decode</field>
 						  </block>
 						</value>
-						<statement name="ELSE">
-						  <block type="servermodule_feedback">
-							<value name="text">
-							  <block type="text">
-								<field name="TEXT">Command is not defined.</field>
-							  </block>
-							</value>
-						  </block>
-						</statement>
 					  </block>
 					</next>
 				  </block>
 				</statement>
 			  </block>
-			  <block type="amb82_mini_chat_myfirmata">
-				<field name="baudrate">115200</field>
-				<field name="framesize">VIDEO_VGA</field>
-				<value name="ssid">
-				  <block type="text">
-					<field name="TEXT">teacher</field>
+			</next>
+		  </block>
+			  <block type="customcode_comment">
+				<value name="text">
+				  <block type="text" id="_{js$I+1e9z9RZ.lM)[S">
+					<field name="TEXT">首頁:80、串流:81、截圖:82</field>
 				  </block>
 				</value>
-				<value name="password">
-				  <block type="text">
-					<field name="TEXT">12345678</field>
-				  </block>
-				</value>
-				<value name="ssid_ap">
-				  <block type="text">
-					<field name="TEXT">AmebaPro2</field>
-				  </block>
-				</value>
-				<value name="password_ap">
-				  <block type="text">
-					<field name="TEXT">12345678</field>
-				  </block>
-				</value>				
-				<value name="width">
-				  <block type="math_number">
-					<field name="NUM">640</field>
-				  </block>
-				</value> 
-				<value name="height">
-				  <block type="math_number">
-					<field name="NUM">480</field>
-				  </block>
-				</value> 
-				<statement name="ExecuteCommand">
-				  <block type="customcode_comment">
-					<value name="text">
-					  <block type="text">
-						<field name="TEXT">http://192.168.xxx.xxx/?chat=message</field>
+				<next>
+				  <block type="amb82_mini_chat_myfirmata" id="$HcNBi6vDp17nQqIh#W@">
+					<field name="baudrate">115200</field>
+					<field name="framesize">VIDEO_VGA</field>
+					<field name="rotation">0</field>
+					<value name="ssid">
+					  <block type="text" id="[..SivK~,5~gzEkG1_r,">
+						<field name="TEXT">teacher</field>
 					  </block>
 					</value>
-					<next>
-					  <block type="controls_if">
-						<mutation else="1"></mutation>
-						<value name="IF0">
-						  <block type="servermodule_cmd">
-							<value name="text">
-							  <block type="text">
-								<field name="TEXT">chat</field>
-							  </block>
-							</value>
+					<value name="password">
+					  <block type="text" id="~(H2so?_YiMnsg}$c;03">
+						<field name="TEXT">12345678</field>
+					  </block>
+					</value>
+					<value name="ssid_ap">
+					  <block type="text" id="`Oj$cDBL[yr,UiMdz9GI">
+						<field name="TEXT">AmebaPro2</field>
+					  </block>
+					</value>
+					<value name="password_ap">
+					  <block type="text" id="`V4jpEOO/P]-L3$R=izT">
+						<field name="TEXT">12345678</field>
+					  </block>
+					</value>
+					<value name="width">
+					  <block type="math_number" id="5o_c/k9./E87V7bE(p]u">
+						<field name="NUM">640</field>
+					  </block>
+					</value>
+					<value name="height">
+					  <block type="math_number" id="6eXd!gh;6*2Ob!!?qElP">
+						<field name="NUM">480</field>
+					  </block>
+					</value>
+					<statement name="ExecuteCommand">
+					  <block type="customcode_comment" id="Hm1/u|ES^:60|lsytePQ">
+						<value name="text">
+						  <block type="text" id="^OES7+*w7E+l1LLW|EE0">
+							<field name="TEXT">網址參數格式 ?cmd=p1;p2;p3;p4;p5;p6;p7;p8;p9</field>
 						  </block>
 						</value>
-						<statement name="ELSE">
-						  <block type="servermodule_feedback">
+						<next>
+						  <block type="customcode_comment" id="O9v;J|*BJF`e8@B!*lmk">
 							<value name="text">
-							  <block type="text">
-								<field name="TEXT">Command is not defined.</field>
+							  <block type="text" id="Ptv+st]F}:AkH[1+#!Ny">
+								<field name="TEXT">?chat=message</field>
 							  </block>
 							</value>
+							<next>
+							  <block type="controls_if" id="nx0j.!;2LUu87LxyjJ5U">
+								<mutation else="1"></mutation>
+								<value name="IF0">
+								  <block type="servermodule_cmd" id="8Yk3bCz56nRB,LVlCYjv">
+									<field name="parameter">cmd</field>
+									<value name="text">
+									  <block type="text" id="vVO0TS;I7/4Y0:P7q[`X">
+										<field name="TEXT">chat</field>
+									  </block>
+									</value>
+								  </block>
+								</value>
+								<statement name="DO0">
+								  <block type="fu_serial_println" id="b{FU.h4kG|F}z{5:d=D%">
+									<field name="serial">Serial</field>
+									<value name="data">
+									  <shadow type="text" id="f9u9xvtR-q3Vqf|#Cf9*">
+										<field name="TEXT"></field>
+									  </shadow>
+									  <block type="servermodule_parameter_variable_urldecode" id="M:xe)+5wG^1}Xs}.ibja">
+										<field name="parameter">p1</field>
+										<field name="func">decode</field>
+									  </block>
+									</value>
+								  </block>
+								</statement>
+								<statement name="ELSE">
+								  <block type="servermodule_feedback" id="3HnUad-pY*pGcpWfiiU+">
+									<value name="text">
+									  <block type="text" id="R$G`U)`Nv8Xe+a%9+Oth">
+										<field name="TEXT">Command is not defined.</field>
+									  </block>
+									</value>
+								  </block>
+								</statement>
+							  </block>
+							</next>
 						  </block>
-						</statement>
+						</next>
 					  </block>
-					</next>
+					</statement>
 				  </block>
-				</statement>
-			  </block>			  
+				</next>
+			  </block>
 			  <block type="amb82_mini_stream_url">							
 			  </block>			  
 		</category>		
@@ -10644,6 +10620,13 @@
 		  </block>
 		  <block type="esp32_bluetooth_readdata" id="8"></block> 
 		  <block type="esp32_bluetooth_getdata" id="10"></block>
+		  <block type="servermodule_bluetooth_feedback_newline" inline="true">
+			<value name="text">
+			  <block type="text" id="250">
+				<field name="TEXT"></field>
+			  </block>
+			</value>
+		  </block>
 		  <block type="esp32_myfirmata_bluetooth" id="232">
 			<field name="baudrate">9600</field>
 			<value name="blename">
@@ -13996,18 +13979,10 @@
 			  </block>
 			</value>		
 		</block>
-	   <block type="controls_if">
-		 <value name="IF0">
-		   <block type="ps2_button_event">
-		   </block>
-		 </value>
-	   </block>		
-	    <block type="controls_if">
-	      <value name="IF0">
-		    <block type="ps2_stick_direction">
-		    </block>
-		  </value>
-	    </block>		
+	   <block type="ps2_button_event">
+	   </block>
+		<block type="ps2_stick_direction">
+		</block>	   		
 		<block type="ps2_analog_read"></block>
 		<block type="ps2_pressures_read"></block>	
 		<block type="ps2_initial_func"></block>		
@@ -14099,18 +14074,10 @@
 			  </block>
 			</value>		
 		</block>
-	   <block type="controls_if">
-		 <value name="IF0">
-		   <block type="ps2_button_event">
-		   </block>
-		 </value>
-	   </block>		
-	    <block type="controls_if">
-	      <value name="IF0">
-		    <block type="ps2_stick_direction">
-		    </block>
-		  </value>
-	    </block>		
+		<block type="ps2_button_event">
+		</block>	
+		<block type="ps2_stick_direction">
+		</block>	
 		<block type="ps2_analog_read"></block>
 		<block type="ps2_pressures_read"></block>	
 		<block type="ps2_initial_func"></block>
