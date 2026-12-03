@@ -15,7 +15,6 @@
             if (isTouch) document.documentElement.classList.add('touch-device');
         })();
     </script>
-<script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 <style>
@@ -123,6 +122,11 @@ kbd { background:#1e293b; border:1px solid #334155; border-radius:4px; padding:1
 .ps-claim { white-space: nowrap; }
 @media (max-width: 640px) { .ps-player { grid-template-columns: 1fr auto; } .ps-padsel, .ps-pstat { grid-column: 1 / -1; } }
 </style>
+    <!-- 樣式：原 Tailwind CDN 已改為事先編譯好的靜態 CSS（只含本檔用到的 class），不需連線、也不再出現 production 警告。
+         放在 </head> 前，與原本 CDN 樣式的層疊順序相同（會覆蓋上方自訂樣式中同等級的規則） -->
+    <style id="appUtilities">
+*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.\!container{width:100%!important}.container{width:100%}@media (min-width:640px){.\!container{max-width:640px!important}.container{max-width:640px}}@media (min-width:768px){.\!container{max-width:768px!important}.container{max-width:768px}}@media (min-width:1024px){.\!container{max-width:1024px!important}.container{max-width:1024px}}@media (min-width:1280px){.\!container{max-width:1280px!important}.container{max-width:1280px}}@media (min-width:1536px){.\!container{max-width:1536px!important}.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.bottom-0{bottom:0}.left-0{left:0}.left-1\/2{left:50%}.right-0{right:0}.top-0{top:0}.top-1\/2{top:50%}.top-7{top:1.75rem}.z-10{z-index:10}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.z-\[45\]{z-index:45}.mx-2{margin-left:.5rem;margin-right:.5rem}.mx-4{margin-left:1rem;margin-right:1rem}.my-1{margin-top:.25rem;margin-bottom:.25rem}.my-2{margin-top:.5rem;margin-bottom:.5rem}.my-4{margin-top:1rem;margin-bottom:1rem}.my-auto{margin-top:auto;margin-bottom:auto}.-ml-2{margin-left:-.5rem}.-mt-2{margin-top:-.5rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.ml-1{margin-left:.25rem}.mr-1\.5{margin-right:.375rem}.mr-2{margin-right:.5rem}.mr-auto{margin-right:auto}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-1\.5{height:.375rem}.h-11{height:2.75rem}.h-2\.5{height:.625rem}.h-4{height:1rem}.h-6{height:1.5rem}.h-screen{height:100vh}.w-1\.5{width:.375rem}.w-11{width:2.75rem}.w-2\.5{width:.625rem}.w-28{width:7rem}.w-4{width:1rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-full{width:100%}.w-screen{width:100vw}.min-w-0{min-width:0}.min-w-\[12rem\]{min-width:12rem}.min-w-\[14rem\]{min-width:14rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-\[92\%\]{max-width:92%}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.flex-none{flex:none}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.-translate-y-1{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1{--tw-translate-y:-0.25rem}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize{resize:both}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-\[auto_1fr\]{grid-template-columns:auto 1fr}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-x-3{-moz-column-gap:.75rem;column-gap:.75rem}.gap-x-5{-moz-column-gap:1.25rem;column-gap:1.25rem}.gap-y-1{row-gap:.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-cyan-500\/20{border-color:rgba(6,182,212,.2)}.border-cyan-500\/25{border-color:rgba(6,182,212,.25)}.border-cyan-500\/40{border-color:rgba(6,182,212,.4)}.border-emerald-500\/20{border-color:rgba(16,185,129,.2)}.border-emerald-500\/25{border-color:rgba(16,185,129,.25)}.border-emerald-500\/30{border-color:rgba(16,185,129,.3)}.border-emerald-500\/50{border-color:rgba(16,185,129,.5)}.border-rose-500\/20{border-color:rgba(244,63,94,.2)}.border-rose-500\/50{border-color:rgba(244,63,94,.5)}.border-slate-600\/40{border-color:rgba(71,85,105,.4)}.border-slate-700\/30{border-color:rgba(51,65,85,.3)}.border-slate-700\/50{border-color:rgba(51,65,85,.5)}.border-slate-700\/60{border-color:rgba(51,65,85,.6)}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.border-yellow-400\/60{border-color:rgba(250,204,21,.6)}.border-yellow-500\/20{border-color:rgba(234,179,8,.2)}.border-yellow-500\/30{border-color:rgba(234,179,8,.3)}.border-yellow-500\/40{border-color:rgba(234,179,8,.4)}.border-yellow-500\/50{border-color:rgba(234,179,8,.5)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1))}.bg-cyan-400\/70{background-color:rgba(34,211,238,.7)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153/var(--tw-bg-opacity,1))}.bg-emerald-400\/70{background-color:rgba(52,211,153,.7)}.bg-emerald-500\/15{background-color:rgba(16,185,129,.15)}.bg-sky-400{--tw-bg-opacity:1;background-color:rgb(56 189 248/var(--tw-bg-opacity,1))}.bg-slate-500{--tw-bg-opacity:1;background-color:rgb(100 116 139/var(--tw-bg-opacity,1))}.bg-slate-600{--tw-bg-opacity:1;background-color:rgb(71 85 105/var(--tw-bg-opacity,1))}.bg-slate-800\/40{background-color:rgba(30,41,59,.4)}.bg-slate-900\/80{background-color:rgba(15,23,42,.8)}.bg-slate-950\/40{background-color:rgba(2,6,23,.4)}.bg-slate-950\/60{background-color:rgba(2,6,23,.6)}.bg-slate-950\/95{background-color:rgba(2,6,23,.95)}.bg-yellow-400\/10{background-color:rgba(250,204,21,.1)}.bg-yellow-500\/5{background-color:rgba(234,179,8,.05)}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-emerald-400{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgba(52,211,153,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-rose-400{--tw-gradient-from:#fb7185 var(--tw-gradient-from-position);--tw-gradient-to:rgba(251,113,133,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-yellow-300{--tw-gradient-to:rgba(253,224,71,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#fde047 var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-blue-400{--tw-gradient-to:#60a5fa var(--tw-gradient-to-position)}.to-cyan-400{--tw-gradient-to:#22d3ee var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.p-1\.5{padding:.375rem}.p-3{padding:.75rem}.p-4{padding:1rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pl-3{padding-left:.75rem}.pl-4{padding-left:1rem}.pr-3{padding-right:.75rem}.pt-1{padding-top:.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-6xl{font-size:3.75rem;line-height:1}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[8px\]{font-size:8px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.tracking-widest{letter-spacing:.1em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-blue-300{--tw-text-opacity:1;color:rgb(147 197 253/var(--tw-text-opacity,1))}.text-blue-400{--tw-text-opacity:1;color:rgb(96 165 250/var(--tw-text-opacity,1))}.text-cyan-200{--tw-text-opacity:1;color:rgb(165 243 252/var(--tw-text-opacity,1))}.text-cyan-300{--tw-text-opacity:1;color:rgb(103 232 249/var(--tw-text-opacity,1))}.text-cyan-400{--tw-text-opacity:1;color:rgb(34 211 238/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.text-rose-500{--tw-text-opacity:1;color:rgb(244 63 94/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-transparent{color:transparent}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-yellow-100{--tw-text-opacity:1;color:rgb(254 249 195/var(--tw-text-opacity,1))}.text-yellow-300{--tw-text-opacity:1;color:rgb(253 224 71/var(--tw-text-opacity,1))}.text-yellow-400{--tw-text-opacity:1;color:rgb(250 204 21/var(--tw-text-opacity,1))}.opacity-0{opacity:0}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-2xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-\[0_0_50px_rgba\(34\2c 211\2c 238\2c 0\.12\)\]{--tw-shadow:0 0 50px rgba(34,211,238,.12);--tw-shadow-colored:0 0 50px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_60px_rgba\(16\2c 185\2c 129\2c 0\.15\)\]{--tw-shadow:0 0 60px rgba(16,185,129,.15);--tw-shadow-colored:0 0 60px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_6px_rgba\(52\2c 211\2c 153\2c 0\.8\)\]{--tw-shadow:0 0 6px rgba(52,211,153,.8);--tw-shadow-colored:0 0 6px var(--tw-shadow-color)}.shadow-\[0_0_6px_rgba\(52\2c 211\2c 153\2c 0\.8\)\],.shadow-xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color)}.outline{outline-style:solid}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.duration-500{transition-duration:.5s}.hover\:bg-emerald-500\/25:hover{background-color:rgba(16,185,129,.25)}.hover\:text-cyan-200:hover{--tw-text-opacity:1;color:rgb(165 243 252/var(--tw-text-opacity,1))}.hover\:text-emerald-300:hover{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.hover\:text-rose-300:hover{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:text-yellow-200:hover{--tw-text-opacity:1;color:rgb(254 240 138/var(--tw-text-opacity,1))}@media (min-width:640px){.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:768px){.md\:hidden{display:none}.md\:h-7{height:1.75rem}.md\:w-7{width:1.75rem}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:gap-2{gap:.5rem}.md\:gap-3{gap:.75rem}.md\:p-6{padding:1.5rem}.md\:px-2\.5{padding-left:.625rem;padding-right:.625rem}.md\:px-6{padding-left:1.5rem;padding-right:1.5rem}.md\:px-7{padding-left:1.75rem;padding-right:1.75rem}.md\:px-8{padding-left:2rem;padding-right:2rem}.md\:py-5{padding-top:1.25rem;padding-bottom:1.25rem}.md\:py-6{padding-top:1.5rem;padding-bottom:1.5rem}.md\:text-2xl{font-size:1.5rem;line-height:2rem}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-6xl{font-size:3.75rem;line-height:1}.md\:text-7xl{font-size:4.5rem;line-height:1}.md\:text-\[10px\]{font-size:10px}.md\:text-\[11px\]{font-size:11px}.md\:text-\[9px\]{font-size:9px}.md\:text-base{font-size:1rem;line-height:1.5rem}.md\:text-lg{font-size:1.125rem;line-height:1.75rem}.md\:text-sm{font-size:.875rem;line-height:1.25rem}.md\:text-xl{font-size:1.25rem;line-height:1.75rem}.md\:text-xs{font-size:.75rem;line-height:1rem}}
+    </style>
 </head>
 <body class="w-screen h-screen bg-black">
 <!-- 搖桿設定與校正（雙搖桿監看器）：開啟遊戲時先顯示，遊戲中可點各畫面的手把按鈕重新開啟 -->
@@ -672,6 +676,283 @@ window.PERF = (function () {
 
 </script>
 
+<script>
+// ============================================================
+// 馬達模組（MOTOR）：有刷／無刷馬達、速度檔位、電池壓降、空氣阻力
+// 與 drone_racing_base.html 使用相同的數值，所有遊戲共用。
+//   · 單人版：B 鍵切換有刷／無刷（需在地面），G 鍵循環速度檔位
+//   · 多人版：全隊共用一個設定；鍵盤版用 Shift+B／Shift+G（B、G 是防守機的飛行鍵），控制器版沒有鍵盤飛行鍵，直接用 B／G
+//   · AI 控制的無人機使用自己的運動模型，不受本模組影響
+// 數值為同級 20cm 球機的典型估計值，尚未以實機校準：
+//   maxThrust      滿油門總推力 (N)；0.3kg × 9.8 = 2.94N，無刷推重比約 4.6、有刷約 1.6（懸停油門約 62%）
+//   tauUp/tauDown  馬達加速／減速的時間常數 (秒)
+//   tauAttitude    機身傾斜到目標角度的時間常數 (秒)；馬達越慢、傾斜越鈍，煞車也越容易滑過頭
+//   batterySag     整場（matchSeconds 秒）電池壓降造成的最大推力衰減比例
+//   gears          速度檔位：飛控限制的最大傾角、升降速度、偏航速度
+// 空氣阻力 = -(LINEAR_DRAG + QUAD_DRAG × 速度) × 速度向量：
+//   使無刷高速檔（傾角 55°）極速約 25 km/h、有刷高速檔（30°）約 15 km/h
+// ============================================================
+window.MOTOR = (function () {
+    'use strict';
+    const PROFILES = {
+        brushless: {
+            label: '無刷', maxThrust: 13.5, tauUp: 0.03, tauDown: 0.04,
+            tauAttitude: 0.08, yawRampSpeed: 6.0,
+            batterySag: 0.08, matchSeconds: 180,
+            soundBase: 70, soundRange: 260, soundWave: 'sawtooth',
+            gears: [
+                { label: '低速', tiltDeg: 25, climb: 0.7, yawDeg: 90 },
+                { label: '中速', tiltDeg: 40, climb: 1.5, yawDeg: 180 },
+                { label: '高速', tiltDeg: 55, climb: 2.5, yawDeg: 270 }
+            ]
+        },
+        brushed: {
+            label: '有刷', maxThrust: 4.7, tauUp: 0.08, tauDown: 0.12,
+            tauAttitude: 0.25, yawRampSpeed: 3.5,
+            batterySag: 0.22, matchSeconds: 180,
+            soundBase: 180, soundRange: 420, soundWave: 'square',
+            gears: [
+                { label: '低速', tiltDeg: 15, climb: 0.5, yawDeg: 60 },
+                { label: '中速', tiltDeg: 22, climb: 0.8, yawDeg: 90 },
+                { label: '高速', tiltDeg: 30, climb: 1.2, yawDeg: 120 }
+            ]
+        }
+    };
+    const LINEAR_DRAG = 0.10, QUAD_DRAG = 0.075;
+    const PHYS_STEP = 1 / 480;   // 物理子步長：馬達延遲加上定高 PD 屬於較「硬」的動態，大步長會震盪
+
+    const state = { type: 'brushed', gear: 0 };     // 預設有刷、低速檔
+    const entities = [];                              // 由玩家操控、經過本模組物理的無人機
+    let cfg = { mode: 'single', notify: null, shiftKeys: false };
+
+    function profile() { return PROFILES[state.type]; }
+    function gear() { return profile().gears[state.gear]; }
+
+    // 每個物理步開頭呼叫：把目前設定寫入該機的飛行常數
+    function apply(e) {
+        if (e.__motor !== true) {
+            e.__motor = true;
+            e.motorThrust = 0;
+            e.flightTime = 0;
+            entities.push(e);
+        }
+        const p = profile(), g = gear(), c = e.constants;
+        c.maxThrottleThrust = p.maxThrust;
+        c.maxTilt = g.tiltDeg * Math.PI / 180;
+        c.yawSpeed = g.yawDeg * Math.PI / 180;
+        c.yawRampSpeed = p.yawRampSpeed;
+        c.climbRate = g.climb;
+        c.linearDrag = LINEAR_DRAG;
+        c.quadDrag = QUAD_DRAG;
+    }
+    // 電池壓降後的實際最大推力
+    function effectiveMax(e) {
+        const p = profile();
+        return p.maxThrust * (1 - p.batterySag * Math.min(1, (e.flightTime || 0) / p.matchSeconds));
+    }
+    // 馬達實際輸出推力：以一階延遲追趕油門指令，同時累計電池用量
+    function thrust(e, dt) {
+        const p = profile();
+        const cmd = e.input.throttle * effectiveMax(e);
+        const tau = cmd > e.motorThrust ? p.tauUp : p.tauDown;
+        e.motorThrust += (cmd - e.motorThrust) * (1 - Math.exp(-dt / tau));
+        if (e.input.throttle > 0.02) e.flightTime += dt;
+        return e.motorThrust;
+    }
+    // 姿態追趕係數（一階時間常數）
+    function attAlpha(dt) { return 1 - Math.exp(-dt / profile().tauAttitude); }
+    // 空氣阻力係數（乘上速度向量即為阻力）
+    function dragCoef(e) { return LINEAR_DRAG + QUAD_DRAG * e.velocity.length(); }
+    // 子步數
+    function subSteps(dt) { return Math.max(1, Math.ceil(dt / PHYS_STEP)); }
+
+    // 引擎音：音高跟著馬達實際輸出走，有刷機音色較尖
+    function soundFreq(e) {
+        const p = profile();
+        return p.soundBase + ((e.motorThrust || 0) / p.maxThrust) * p.soundRange;
+    }
+    function syncWave(osc) { if (osc && osc.type !== profile().soundWave) osc.type = profile().soundWave; }
+
+    function resetAll() { entities.forEach(e => { e.motorThrust = 0; e.flightTime = 0; }); }
+
+    function say(text) {
+        try {
+            if (cfg.notify) cfg.notify(text, entities);
+        } catch (err) { }
+    }
+
+    // 切換有刷／無刷：比照實機，所有玩家的無人機都在地面才能換，切換後視為換上新電池
+    function toggleType() {
+        const airborne = entities.some(e => e.position.y > 0.15 || (e.autoFlightState && e.autoFlightState !== 'none'));
+        if (airborne) { say(cfg.mode === 'multi' ? '全隊降落後才能切換馬達類型' : '請先降落再切換馬達類型'); return; }
+        state.type = state.type === 'brushless' ? 'brushed' : 'brushless';
+        entities.forEach(e => { e.motorThrust = 0; e.flightTime = 0; });
+        const p = profile();
+        const tw = (p.maxThrust / (0.30 * 9.8)).toFixed(1);
+        say(`${cfg.mode === 'multi' ? '全隊' : ''}已切換為${p.label}馬達：推重比 ${tw}，電池已換新`);
+        refreshButtons();
+    }
+    // 循環切換速度檔位（低 → 中 → 高 → 低）；比照實機遙控器，空中也可以切換
+    function cycleGear() {
+        state.gear = (state.gear + 1) % profile().gears.length;
+        const g = gear();
+        say(`${cfg.mode === 'multi' ? '全隊' : ''}速度檔位：${g.label}（最大傾角 ${g.tiltDeg}°）`);
+        refreshButtons();
+    }
+
+    // ---------------- 介面（執行時建立，只用行內樣式與既有 class）----------------
+    const COLORS = { motor: '#fbbf24', gear: '#22d3ee' };
+    const buttons = [];
+    function keyHint(k) { return cfg.shiftKeys ? 'Shift+' + k : k; }
+    function makeButton(templateBtn, kind) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = templateBtn.className;
+        b.style.width = 'auto';
+        b.style.paddingLeft = '8px';
+        b.style.paddingRight = '8px';
+        b.style.color = COLORS[kind];
+        b.style.whiteSpace = 'nowrap';
+        b.title = kind === 'motor' ? `切換有刷／無刷馬達（${keyHint('B')}，需在地面）` : `切換速度檔位（${keyHint('G')}）`;
+        b.dataset.motorKind = kind;
+        b.addEventListener('click', (ev) => { ev.stopPropagation(); kind === 'motor' ? toggleType() : cycleGear(); b.blur(); });
+        buttons.push(b);
+        return b;
+    }
+    function refreshButtons() {
+        buttons.forEach(b => {
+            const text = b.dataset.motorKind === 'motor' ? profile().label : gear().label;
+            const key = b.dataset.motorKind === 'motor' ? keyHint('B') : keyHint('G');
+            const html = `<span style="font-size:10px;font-weight:600" class="tech-font">${text}<span class="kb-only"> (${key})</span></span>`;
+            if (b.innerHTML !== html) b.innerHTML = html;
+        });
+    }
+    function hintHTML() {
+        return `<span style="color:${COLORS.motor};font-weight:700">${keyHint('B')}</span> 切換有刷／無刷馬達（${cfg.mode === 'multi' ? '全隊共用，需全隊在地面' : '需在地面'}）　` +
+            `<span style="color:${COLORS.gear};font-weight:700">${keyHint('G')}</span> 切換速度檔位（低／中／高）`;
+    }
+    function infoBox() {
+        const d = document.createElement('div');
+        d.className = 'tech-font';
+        d.style.cssText = 'margin:8px auto 12px;padding:8px 10px;max-width:640px;text-align:left;font-size:11px;line-height:1.6;color:#94a3b8;' +
+            'background:rgba(15,23,42,.8);border:1px solid rgba(245,158,11,.25);border-radius:8px';
+        d.innerHTML =
+            `<div style="color:${COLORS.motor};font-weight:700;margin-bottom:2px">馬達類型與速度檔位<span class="kb-only">（${keyHint('B')}／${keyHint('G')}）</span>　<span style="color:#94a3b8;font-weight:400">預設：有刷・低速</span></div>` +
+            `<div><span style="color:#67e8f9">無刷</span>：推重比約 4.6、加減速快、煞車停得準、整場推力衰減小</div>` +
+            `<div><span style="color:#fcd34d">有刷</span>：推重比約 1.6、傾斜慢、煞車易滑過頭、後半場推力明顯下降</div>` +
+            `<div style="margin-top:2px"><span style="color:${COLORS.gear};font-weight:700">速度檔位</span>：限制最大傾角與升降速度。無刷 低 25°／中 40°／高 55°，有刷 低 15°／中 22°／高 30°</div>` +
+            (cfg.mode === 'multi' ? '<div style="margin-top:2px">多人對戰時全隊共用同一個設定；AI 無人機不受影響。</div>' : '');
+        return d;
+    }
+    function textOf(el) { return (el.textContent || '').replace(/\s+/g, ''); }
+
+    function initUI() {
+        // 1. 切換按鈕：多人版放在全域按鈕列（btnMuteAll）旁；單人版放在靜音按鈕旁。
+        //    多人分割畫面若只有各面板自己的按鈕列（面板很窄、放不下），不加按鈕，改用 Shift+B／Shift+G 與面板上的狀態標籤
+        const anchors = [];
+        const muteAll = document.getElementById('btnMuteAll');
+        if (muteAll) anchors.push(muteAll);
+        else if (cfg.mode === 'single') document.querySelectorAll('[id$="btnSound"]').forEach(el => anchors.push(el));
+        anchors.forEach(a => {
+            if (!a.parentNode) return;
+            a.parentNode.insertBefore(makeButton(a, 'motor'), a);
+            a.parentNode.insertBefore(makeButton(a, 'gear'), a);
+            const cs = getComputedStyle(a.parentNode);
+            if (cs.display === 'flex') a.parentNode.style.flexWrap = 'wrap';
+        });
+        refreshButtons();
+
+        // 2. 開場說明：在「按任意鍵開始」提示前加上按鍵說明；有開場畫面的再加一塊馬達說明
+        const startHints = Array.from(document.querySelectorAll('p.kb-only')).filter(p => /任意鍵/.test(p.textContent));
+        startHints.forEach(p => {
+            const h = document.createElement('p');
+            h.className = 'kb-only tech-font';
+            h.style.cssText = 'font-size:10px;color:#94a3b8;margin-top:6px;line-height:1.5';
+            h.innerHTML = hintHTML();
+            p.parentNode.insertBefore(h, p);
+        });
+        const launch = document.getElementById('btnLaunch') || document.getElementById('btnStart');
+        if (launch && launch.parentNode) launch.parentNode.insertBefore(infoBox(), launch);
+
+        // 3. 按鍵清單：在「靜音切換」那一項後面加上 B／G（開場清單與右下操作指南）
+        if (cfg.mode === 'single') {
+            document.querySelectorAll('li').forEach(li => {
+                if (!/靜音切換/.test(li.textContent) || li.dataset.motorDone) return;
+                li.dataset.motorDone = '1';
+                [['B', '切換有刷／無刷馬達（需在地面）', COLORS.motor], ['G', '切換速度檔位（低／中／高）', COLORS.gear]].reverse().forEach(([k, t, col]) => {
+                    const n = document.createElement('li');
+                    const keySpan = li.querySelector('span');
+                    n.innerHTML = `<span class="${keySpan ? keySpan.className : ''}" style="color:${col}">${k}</span> ${t}`;
+                    li.parentNode.insertBefore(n, li.nextSibling);
+                });
+            });
+            document.querySelectorAll('span').forEach(sp => {
+                if (textOf(sp) !== '靜音切換：' || sp.children.length) return;
+                const row = sp.parentNode;
+                if (!row || row.dataset.motorDone) return;
+                row.dataset.motorDone = '1';
+                const keyEl = row.querySelectorAll('span')[1];
+                [['B', '切換有刷／無刷（需在地面）：', COLORS.motor], ['G', '速度檔位（低／中／高）：', COLORS.gear]].forEach(([k, t, col]) => {
+                    const n = row.cloneNode(false);
+                    n.innerHTML = `<span>${t}</span><span class="${keyEl ? keyEl.className : ''}" style="color:${col}">${k}</span>`;
+                    row.parentNode.insertBefore(n, row);
+                });
+            });
+        }
+    }
+
+    // 每格更新：在遙測區旁顯示「無刷 · 中速 · 電量 87%」
+    // where = 'before'：放在 anchor 前；'after'：放在 anchor 後
+    function hud(e, anchor, where) {
+        if (!anchor || !e || !e.__motor) return;   // 只顯示玩家操控（經過本模組物理）的無人機
+        let badge = e.__motorBadge;
+        if (!badge || !badge.isConnected) {
+            badge = document.createElement('span');
+            badge.className = 'tech-font';
+            badge.style.cssText = 'font-size:9px;padding:1px 6px;border-radius:9999px;white-space:nowrap;margin:0 4px;display:inline-block';
+            if (where === 'after') anchor.parentNode.insertBefore(badge, anchor.nextSibling);
+            else anchor.parentNode.insertBefore(badge, anchor);
+            e.__motorBadge = badge;
+        }
+        const p = profile();
+        const batt = Math.max(0, Math.round(100 * (1 - (e.flightTime || 0) / p.matchSeconds)));
+        const text = `${p.label} · ${gear().label} · 電量 ${batt}%`;
+        if (badge.textContent !== text) badge.textContent = text;
+        const brushed = state.type === 'brushed';
+        const col = brushed ? '#fcd34d' : '#67e8f9';
+        if (badge.style.color !== col) {
+            badge.style.color = col;
+            badge.style.background = brushed ? 'rgba(245,158,11,.1)' : 'rgba(6,182,212,.1)';
+            badge.style.border = '1px solid ' + (brushed ? 'rgba(245,158,11,.3)' : 'rgba(6,182,212,.3)');
+        }
+    }
+
+    // ---------------- 鍵盤 ----------------
+    function onKey(e) {
+        if (e.repeat || e.ctrlKey || e.altKey || e.metaKey) return;
+        const tag = e.target && e.target.tagName;
+        if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+        const isB = e.code === 'KeyB', isG = e.code === 'KeyG';
+        if (!isB && !isG) return;
+        if (cfg.shiftKeys && !e.shiftKey) return;   // 鍵盤多人版：B、G 是防守機飛行鍵，要按 Shift
+        if (isB) toggleType(); else cycleGear();
+        if (cfg.shiftKeys) { e.preventDefault(); e.stopImmediatePropagation(); }
+    }
+
+    function setup(options) {
+        cfg = Object.assign(cfg, options || {});
+        window.addEventListener('keydown', onKey, true);
+        const run = () => setTimeout(initUI, 0);
+        if (document.readyState === 'complete') run(); else window.addEventListener('load', run);
+    }
+
+    return {
+        PROFILES, state, profile, gear, apply, effectiveMax, thrust, attAlpha, dragCoef, subSteps,
+        soundFreq, syncWave, resetAll, toggleType, cycleGear, hud, setup, entities
+    };
+})();
+
+</script>
 <script>
 (function(){
 'use strict';
@@ -1607,7 +1888,13 @@ function createExplosion(position, colorHex) {
 function updateParticles(delta) { PERF.updateParticles(particles, delta); }
 
 // ---------------- 無人機物理（六台共用同一套飛控邏輯） ----------------
+// 物理固定子步進（每步最多 1/480 秒，見 MOTOR）：馬達延遲與定高 PD 屬於較「硬」的動態，大步長會震盪
 function updateDronePhysics(rig, delta) {
+    const n = MOTOR.subSteps(delta);
+    for (let i = 0; i < n; i++) updateDronePhysicsStep(rig, delta / n);
+}
+function updateDronePhysicsStep(rig, delta) {
+    MOTOR.apply(rig);
     if (!rig.mesh || !matchStarted) return;
     // FAI 賽事流程：只有比賽進行中（或輪到自己踢點球）才接受手把操控；
     // 局末、局間休息、罰點球輪到別人時，操控鎖定並自動降落
@@ -1623,7 +1910,7 @@ function updateDronePhysics(rig, delta) {
     //  左搖桿上下 -> 定高模式：目標高度變化速率（推到底每秒 1.2 公尺，回中即定高）；手動模式：直接控制推力
     //  左搖桿左右 -> 偏航角速度；右搖桿上下/左右 -> 俯仰/側滾傾角，傾角越大水平速度越快
     const gp = (!locked && rig.gp) || PAD_IDLE;
-    const GP_CLIMB_RATE = 1.2;
+    const GP_CLIMB_RATE = rig.constants.climbRate; // 搖桿推到底的升降速度，依速度檔位（原為 1.2）
     if (gp.connected) {
         // 油門接手：RC 遙控器的油門桿不會自動回中，自動起降或重設之後必須先把油門推過中間一次才接手
         // 油門接手：在中間附近、這一幀越過中間（快速推桿可能跳過中間那一格），或仍停在地面且油門在中間以下
@@ -1652,7 +1939,7 @@ function updateDronePhysics(rig, delta) {
     }
 
     if (Math.abs(rig.touchAltitudeInput) > 0.03) {
-        rig.targetAltitude = THREE.MathUtils.clamp(rig.targetAltitude + rig.touchAltitudeInput * delta * 3.5, 0.10, 2.6);
+        rig.targetAltitude = THREE.MathUtils.clamp(rig.targetAltitude + rig.touchAltitudeInput * delta * rig.constants.climbRate, 0.10, 2.6);
         if (rig.autoFlightState !== 'none') rig.autoFlightState = 'none';
     }
 
@@ -1674,7 +1961,7 @@ function updateDronePhysics(rig, delta) {
     // 不管 delta 多大（例如多台無人機同時被操控、CPU 負載升高造成單幀時間變長）
     // 都不會像原本 THREE.MathUtils.lerp(a, b, delta*rate) 那樣在 delta*rate > 1 時
     // 「衝過目標值甚至反向超出」，這正是先前「無碰撞也會上下抖動不停」的根因。
-    const pitchRollAlpha = 1 - Math.exp(-rig.constants.pitchRollSpeed * 12 * delta);
+    const pitchRollAlpha = MOTOR.attAlpha(delta) /* 依馬達類型：無刷約 80ms、有刷約 250ms */;
     const targetPitchAngle = rig.input.pitch * rig.constants.maxTilt;
     const targetRollAngle = rig.input.roll * rig.constants.maxTilt;
     rig.currentPitch = THREE.MathUtils.lerp(rig.currentPitch, targetPitchAngle, pitchRollAlpha);
@@ -1690,8 +1977,8 @@ function updateDronePhysics(rig, delta) {
     const kpAlt = 11.25, kdAlt = 6.0; // 隨質量同比例縮放（原 15.0 / 8.0 @ 0.4kg）
     const hoverThrust = rig.constants.gravity * rig.constants.mass;
     let targetVerticalForce = hoverThrust + (altError2 * kpAlt) - (climbRate * kdAlt);
-    if (rig.autoFlightState === 'takingoff' && targetVerticalForce < hoverThrust * 0.9) targetVerticalForce = hoverThrust * 1.15;
-    let idealThrottle = targetVerticalForce / rig.constants.maxThrottleThrust;
+    if (rig.autoFlightState === 'takingoff' && (rig.targetAltitude - rig.position.y) > 0.2 && targetVerticalForce < hoverThrust * 0.9) targetVerticalForce = hoverThrust * 1.15;
+    let idealThrottle = targetVerticalForce / MOTOR.effectiveMax(rig); // 以目前電池電壓下的最大推力換算
     rig.input.throttle = THREE.MathUtils.clamp(idealThrottle, 0.0, 1.0);
     if (rig.targetAltitude <= 0.15 && rig.position.y <= 0.11) rig.input.throttle = 0.0;
 
@@ -1701,13 +1988,13 @@ function updateDronePhysics(rig, delta) {
         rig.targetAltitude = THREE.MathUtils.clamp(rig.position.y, 0.10, 2.6);
     }
 
-    const thrustAmount = rig.input.throttle * rig.constants.maxThrottleThrust;
+    const thrustAmount = MOTOR.thrust(rig, delta); // 馬達一階延遲追趕油門指令（無刷約 30ms、有刷約 80ms）
     const localUp = new THREE.Vector3(0, 1, 0);
     localUp.applyEuler(new THREE.Euler(rig.currentPitch, 0, rig.currentRoll, 'YXZ'));
     localUp.applyAxisAngle(new THREE.Vector3(0, 1, 0), rig.rotation.y);
     const forceThrust = localUp.multiplyScalar(thrustAmount);
     const forceGravity = new THREE.Vector3(0, -rig.constants.gravity * rig.constants.mass, 0);
-    const forceDrag = rig.velocity.clone().multiplyScalar(-rig.constants.linearDrag);
+    const forceDrag = rig.velocity.clone().multiplyScalar(-MOTOR.dragCoef(rig)) /* 二次阻力＋旋翼阻力 */;
     const totalForce = new THREE.Vector3().add(forceThrust).add(forceGravity).add(forceDrag);
     const acceleration = totalForce.divideScalar(rig.constants.mass);
     rig.velocity.addScaledVector(acceleration, delta);
@@ -3159,7 +3446,7 @@ function createEngineSynth() {
 function updateDroneSoundFor(rig) {
     if (!rig.synth) return;
     const currentSpeed = rig.velocity.length();
-    rig.synth.osc.frequency.value = 70 + rig.input.throttle * 260 + currentSpeed * 3;
+    MOTOR.syncWave(rig.synth.osc); rig.synth.osc.frequency.value = MOTOR.soundFreq(rig) + currentSpeed * 3;
     const armed = rig.input.throttle > 0.02;
     rig.synth.gain.gain.value = soundEnabled ? (armed ? (0.012 + rig.input.throttle * 0.035) : 0) : 0;
 }
@@ -3771,8 +4058,9 @@ function updateHUDFor(rig) {
         if (txt.innerText !== state[1]) txt.innerText = state[1];
     }
     const alt = document.getElementById(rig.id + '-alt'); if (alt) alt.innerText = rig.position.y.toFixed(2);
-    const spd = document.getElementById(rig.id + '-spd'); if (spd) spd.innerText = rig.velocity.length().toFixed(1);
+    const spd = document.getElementById(rig.id + '-spd'); if (spd) spd.innerText = (rig.velocity.length() * 3.6).toFixed(1) /* km/h */;
     const thr = document.getElementById(rig.id + '-thr'); if (thr) thr.innerText = Math.round(rig.input.throttle * 100) + '%';
+    if (thr) MOTOR.hud(rig, thr.parentNode, 'after');
 }
 
 // ---------------- 起飛／降落／靜音 ----------------
@@ -3847,6 +4135,7 @@ function startMatch() {
 }
 // 整場重賽：回到第 1 局、勝局數歸零（需確認，避免比賽中誤按）
 function resetGame() {
+    MOTOR.resetAll(); // 重置視為換上新電池
     if (!matchStarted) return;
     if (match.phase !== 'final' && !window.confirm('確定要整場重賽嗎？目前的局數與比分都會清除，從第 1 局重新開始。')) return;
     restartMatch();
@@ -4702,7 +4991,7 @@ function buildArenaPanels() {
                 <div class="flex items-end justify-between">
                     <div class="glassmorphism rounded-md px-2 py-1 text-[8px] text-slate-300 tech-font flex gap-2">
                         <span>alt <span id="${def.id}-alt" class="text-cyan-300">0.10</span></span>
-                        <span>spd <span id="${def.id}-spd" class="text-emerald-300">0.0</span></span>
+                        <span>spd <span id="${def.id}-spd" class="text-emerald-300">0.0</span> km/h</span>
                         <span>thr <span id="${def.id}-thr" class="text-yellow-300">0%</span></span>
                     </div>
                     <div id="${def.id}-touchControls" class="flex gap-1.5 pointer-events-auto md:hidden">
@@ -4837,6 +5126,9 @@ function animate() {
 })();
 
 })();
+
+// 啟動馬達模組（多人版：全隊共用設定，B／G 切換）
+MOTOR.setup({ mode: 'multi', shiftKeys: false, notify: (t, ents) => (ents.length ? ents : RIGS.filter(r => !r.ai)).forEach(r => notify(r, t)) });
 </script>
 </body>
 </html>
