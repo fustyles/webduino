@@ -10940,7 +10940,7 @@ Blockly.Arduino['tft_initial'] = function(block) {
 	else if (board=="EasyCam")
 		Blockly.Arduino.definitions_.tftinitial = '#include <TFT_eSPI_EC.h>\n#include <U8g2_for_TFT_eSPI.h>\n#include <TJpg_Decoder.h>\n';
 	else if (board=="AmebaPro2")
-		Blockly.Arduino.definitions_.tftinitial = '#include "SPI.h"\n#include <TJpg_Decoder_amb82_france.h>\n#include <U8g2_for_TFT_eSPI_amb82.h>\n#include "AmebaILI9341.h"\n';		
+		Blockly.Arduino.definitions_.tftinitial = '#include "SPI.h"\n#include <TJpg_Decoder_amb82_france.h>\n#include <U8g2_for_TFT_eSPI_amb82.h>\n#include "AmebaILI9341.h"\nint32_t X_OFF = 0;\nint32_t Y_OFF = 0;\n';		
 	else
 		Blockly.Arduino.definitions_.tftinitial = '#include <TFT_eSPI.h>\n#include <U8g2_for_TFT_eSPI.h>\n#include <TJpg_Decoder.h>\n';
 	
@@ -10973,7 +10973,7 @@ Blockly.Arduino['tft_initial'] = function(block) {
 													'  for (j = 0; j < h; j++) {\n'+
 													'    for (i = 0; i < w; i++ ) {\n'+
 													'      if (pgm_read_byte(bitmap + j * byteWidth + i / 8) & (1 << (i & 7))) {\n'+
-													'        tft.drawPixel(x + i, y + j, color);\n'+
+													'        tft.drawPixel(x + i + X_OFF, y + j + Y_OFF, color);\n'+
 													'      }\n'+
 													'    }\n'+
 													'  }\n'+
@@ -10983,18 +10983,18 @@ Blockly.Arduino['tft_initial'] = function(block) {
 													'  if (y>=tft.getHeight())\n'+
 													'    return 0;\n'+
 													'  else {\n'+
-													'    tft.drawBitmap(x, y, w, h, bitmap);\n'+
+													'    tft.drawBitmap(x + X_OFF, y + Y_OFF, w, h, bitmap);\n'+
 													'    return 1;\n'+
 													'  }\n'+
 													'}\n';
                                                     
  
-        if (moniter=="st7735b") {       
+        if (moniter=="st7735b"||moniter=="st7735bo") {       
             Blockly.Arduino.definitions_.tftinitial +=  '#define COLOR_ORDER 0x00  // 0x00 or 0x08\n';
         } else if (moniter=="st7735r") {                  
             Blockly.Arduino.definitions_.tftinitial +=  '#define COLOR_ORDER 0x08  // 0x00 or 0x08\n';
         }
-        if (moniter=="st7735b"||moniter=="st7735r") {
+        if (moniter=="st7735b"||moniter=="st7735bo"||moniter=="st7735r") {
             Blockly.Arduino.definitions_.tftinitial +=  'void setRotationST7735(uint8_t r)\n'+
                                                         '{\n'+
                                                         '  tft.setRotation(r);\n'+
@@ -11005,21 +11005,26 @@ Blockly.Arduino['tft_initial'] = function(block) {
                                                         '    0x60\n'+
                                                         '  };\n'+
                                                         '  tft.writecommand(0x36);\n'+
-                                                        '  tft.writedata(madctl[r & 3] | COLOR_ORDER);\n'+
+                                                        '  tft.writedata(madctl[r & 3] | COLOR_ORDER);\n' +
                                                         '}\n';                                              
         }
 
                                                     
 
 		Blockly.Arduino.setups_.tftsetup = 'SPI.setDefaultFrequency(ILI9341_SPI_FREQUENCY);\n';
-        if (moniter=="st7735b"||moniter=="st7735r") {
+        if (moniter=="st7735b"||moniter=="st7735bo"||moniter=="st7735r") {
             Blockly.Arduino.setups_.tftsetup += '  pinMode(TFT_CS, OUTPUT);\n'+
                                                 '  digitalWrite(TFT_CS, LOW);\n';
         }
 		Blockly.Arduino.setups_.tftsetup += '  tft.begin();\n';
         if (moniter=="st7735b"||moniter=="st7735r") {
             Blockly.Arduino.setups_.tftsetup += '  tft.setResolution(128, 160);\n';
-        }        
+        }
+        else if (moniter=="st7735bo") {
+            Blockly.Arduino.setups_.tftsetup += '  X_OFF = 2;\n';
+            Blockly.Arduino.setups_.tftsetup += '  Y_OFF = 1;\n';            
+            Blockly.Arduino.setups_.tftsetup += '  tft.setResolution(132, 162);\n';
+        }    
 		Blockly.Arduino.setups_.tftsetup += '  tft.fillScreen(ILI9341_BLACK);\n'+
 										   '  tft.clr();\n'+
 										   '  tft.setCursor(0, 0);\n'+
@@ -11029,7 +11034,7 @@ Blockly.Arduino['tft_initial'] = function(block) {
 										   '  u8g2.setForegroundColor(ILI9341_WHITE);\n'+
 										   '  TJpgDec.setJpgScale(1);\n'+
 										   '  TJpgDec.setCallback(tft_output);\n';
-        if (moniter=="st7735b"||moniter=="st7735r") {
+        if (moniter=="st7735b"||moniter=="st7735bo"||moniter=="st7735r") {
             Blockly.Arduino.setups_.tftsetup += '  setRotationST7735(0);\n';
         }                               
 

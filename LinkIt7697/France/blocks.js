@@ -14072,7 +14072,8 @@ Blockly.Blocks['tft_initial'] = {
         .appendField(new Blockly.FieldDropdown([
 			[Blockly.Msg["TFT_GENERAL"],""],
 			[Blockly.Msg["TFT_MONITER_ST7735_BLACK"],"st7735b"],
-			[Blockly.Msg["TFT_MONITER_ST7735_RED"],"st7735r"]
+			[Blockly.Msg["TFT_MONITER_ST7735_RED"],"st7735r"],
+			[Blockly.Msg["TFT_MONITER_ST7735_BLACK"]+"(132x162)","st7735bo"]
 		]), "moniter");        
     this.setInputsInline(true);
 	this.setPreviousStatement(!0);
